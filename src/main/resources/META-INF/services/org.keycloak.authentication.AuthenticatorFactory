@@ -1,1 +1,2 @@
 kc.IdpAttributeLink.IdpAttributeLinkAuthenticatorFactory
+kc.IdpAttributeLink.BrokeredLoginConditionalAuthenticatorFactory
